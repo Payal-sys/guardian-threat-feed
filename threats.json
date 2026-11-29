@@ -1,5 +1,9 @@
 [
   {
+    "hash": "bf2c44a1e21614c84bc0624201e27d763bf9487bec306c5feaed7f654bf4add6",
+    "name": "Android.Malware.Generic"
+  },
+  {
     "hash": "bb865af57a169e71674c398de50c389d159e817fe82b930bc9be84c70be17dc5",
     "name": "Android.Malware.Generic"
   },
@@ -794,10 +798,6 @@
   {
     "hash": "299ae99b84de74b70699d7bb6b946b5f550153288c3fcb854459008ef926b8df",
     "name": "RatHat"
-  },
-  {
-    "hash": "a7b30cf600d474f35a302370b4c6d220687e88d48e7c37f9482f3a0ebb111288",
-    "name": "Android.Malware.Generic"
   },
   {
     "hash": "155079ab793c77fc9d777ed6a19ba1dbfc8b1762e63d5ef63499333659a93699",
