@@ -1,5 +1,29 @@
 [
   {
+    "hash": "a8a0364b903d4f9d6846438b1a2c6ecb6bd2eb3b81d06705bcf28456f6d6a435",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "c857a95736794b28ffda64f24f824b81ace9bb6b17ef310155fbeae04127b10d",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "f603db5a10c3d477355b0949c68ca2c8cfc9fbeae8bd2fc334759bd43d810b6c",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "599593cc7e19578a7ef601b5d3ed018e55441d7da444cfc1b7dafa140ec15c17",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "f06a3ae04fe8ee64bcdfd9d1a547800ccf69c9352fb754a3c271767d61831338",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "a3b0da477462f9db6c01e5cd618b64b44c52edbd04ed8db73de943bfd796dd23",
+    "name": "Android.Malware.Generic"
+  },
+  {
     "hash": "bf2c44a1e21614c84bc0624201e27d763bf9487bec306c5feaed7f654bf4add6",
     "name": "Android.Malware.Generic"
   },
@@ -774,30 +798,6 @@
   {
     "hash": "9db3b1bdf8ebf00b46562621c20a1f8016169c9fe8b4a8206adaf4612c82483f",
     "name": "FlyingEagle"
-  },
-  {
-    "hash": "727a5c98dfb4546dbfa18b910ebea584fd4a22eb2c82e9bc9f351163a549f8da",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "41cb2437b9c6dd4b4479ae3cd00f542d142401dd3149d1fc11b1afba948f2438",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "a69452e56c7ec55b99e5b5ea24a35b299689c959ea4db02a435f304373b1c34e",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "c7f9ed3d6cda7e15a4a532e7eff76318bd3efea75bb823cf2d14ef1b68c6f232",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "608a231bbe257f6d8adbfdc1cfbb3204230fa247e8620d872bc7c41da2fb2cf1",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "299ae99b84de74b70699d7bb6b946b5f550153288c3fcb854459008ef926b8df",
-    "name": "RatHat"
   },
   {
     "hash": "155079ab793c77fc9d777ed6a19ba1dbfc8b1762e63d5ef63499333659a93699",
