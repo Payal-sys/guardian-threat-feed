@@ -1,5 +1,41 @@
 [
   {
+    "hash": "6ffa8cc0f62ac1941a637b62d31f364481eb7f54924c73e1beea09b1ed1cf570",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "b4c20f0c2bdc6cdae60b4a71b2179920bff0d2cd29c306115b2cba1144ad374b",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "7a4611eee7b318af475e2f52ffd0eea39d2cd48acb905fe202a8f125c556ec34",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "5b21c5dd775c864b270c19492e791f27d405e57a8078caea5b68ab179acfac1c",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "380a5990ce96e0b17fda9b50e66cedf879bd529fe18ba099c6a29ebbc3aa5bf2",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "6ccc01957469c36c64f0cf4d2b4667399fb6d85be95ed9ae04c694fcb1a4bae5",
+    "name": "UltraMob"
+  },
+  {
+    "hash": "7beefe82b81faa4baba0aae735fe5e5a4ceb7190975d2776be710e84c55367ae",
+    "name": "UltraMob"
+  },
+  {
+    "hash": "1a10ae63ec23165a7b7cf81247a0263c63fe2dd169d028b5c0e403de84b0e024",
+    "name": "UltraMob"
+  },
+  {
+    "hash": "d73d3fee3bd1ae494ddd5af06e3a9bb8bc7622c1855d21108d6551bf7ca91259",
+    "name": "SilentNet"
+  },
+  {
     "hash": "a8a0364b903d4f9d6846438b1a2c6ecb6bd2eb3b81d06705bcf28456f6d6a435",
     "name": "Android.Malware.Generic"
   },
@@ -313,7 +349,7 @@
   },
   {
     "hash": "11dcb13f9a8a7dcc9821cf4a4bf823e23f614434fdb8ff12113b54b6111f7c39",
-    "name": "Android.Malware.Generic"
+    "name": "UltraMob"
   },
   {
     "hash": "04972ba4b7b4f0788b73495a717759c8e1b81f5e80e919bcf1d8018014827867",
@@ -762,42 +798,6 @@
   {
     "hash": "2320b50f408471735ed7a5f4b186c406daabd40e9a10f5d7db91b40855478127",
     "name": "BtmobRAT"
-  },
-  {
-    "hash": "b59eb84ef03b1cbbbc172f65415a19790d74c72cdae6aa15e196c849a90fb084",
-    "name": "SpyNote"
-  },
-  {
-    "hash": "d89655e83ded58e3f46168f1a6529bd8e1c191f9d2703d70708fbb77b0ebe272",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "778e4ad8f8bcd6e5256692c6d793dad7af2f37e6e72e62ba7b01c43ee907d132",
-    "name": "SpyNote"
-  },
-  {
-    "hash": "2a155f36ff7e29a531332428b022bb717c00fafbd7aa113df1415511b45f36c2",
-    "name": "RatHat"
-  },
-  {
-    "hash": "d2ce31ae5842975733ec5692fd9ad202b856e6bfcdbb752ca645b9ac79aaba2b",
-    "name": "SMSAgent"
-  },
-  {
-    "hash": "001c95efbeb05d1dd63c4f39fa523898034bde9c33f7000a1cb0a7ba0af56a13",
-    "name": "GhostBat"
-  },
-  {
-    "hash": "14083c3f215ab804dbe3e7eeb0139db31c6b2040c1574a25a9ccba7119a7b4e0",
-    "name": "BtmobRAT"
-  },
-  {
-    "hash": "4f0112580aa7d21babfa8ce72016c7018cb545ac8b49b3706983fae1111c6889",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "9db3b1bdf8ebf00b46562621c20a1f8016169c9fe8b4a8206adaf4612c82483f",
-    "name": "FlyingEagle"
   },
   {
     "hash": "155079ab793c77fc9d777ed6a19ba1dbfc8b1762e63d5ef63499333659a93699",
