@@ -1,5 +1,17 @@
 [
   {
+    "hash": "363da37ea8c885be608e92ee304c7e9b20ddd40b371504a22d1d6847dc2443dc",
+    "name": "RatHat"
+  },
+  {
+    "hash": "63b46cde78d299c171921437fb39198abd0c5be518b94bd86a0cde9895c4fbc0",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "e19fe024bfa3367809494407ad6ca809a6f6e77dac95e99f85ba75144e0ba35d",
+    "name": "Android.Malware.Generic"
+  },
+  {
     "hash": "13d99ed50962f1f9e13059d443680d5b69eee50584a917e05094a21ee503224a",
     "name": "BankBot"
   },
@@ -786,18 +798,6 @@
   {
     "hash": "635d5c0714f2bfd99641c85d9bf31eb9bf41eff67b6d24a5dc70e3ebdad876f1",
     "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "163a89d65d977f0253a98e3066273fa9c5e83d0140cf384f1442790eb70092f7",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "185696bf7ab9be689da3377cf43f749fa924228e81f08fcd7b3c534a87ffc5fa",
-    "name": "Veltrix"
-  },
-  {
-    "hash": "d99d71501fda2ace6b9deaa372dd1f2278c54bd5466e3b96e16bc025048e3fa9",
-    "name": "Veltrix"
   },
   {
     "hash": "68035149624491a75d1f52d573e986ae87133e6bc53debb490b28afd48528664",
@@ -1709,18 +1709,6 @@
   },
   {
     "hash": "af010f734f3a8a0abd75894fbc3dd226ca35244d9250124d6cb4074f9907418b",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "f45642b90b7491c505cc4fca450e813ef184ac4689702b883d78f28181064b19",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "5f833c611b71d45ac2bdd5683d24d99b3688e47ec3c485e0b52b96ec7d2392ed",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "1eabf508f10c4ad99c0c666e9dfa4e5ffb29149c81b1a7cd1a2669b7201b9259",
     "name": "Android.Malware.Generic"
   }
 ]
