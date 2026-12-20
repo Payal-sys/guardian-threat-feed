@@ -1,5 +1,57 @@
 [
   {
+    "hash": "96c7fe43807a1786e7e1e02b9fa55b6831ad8063a9bbc444db8260c3dadf8e75",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "40f2c339d940a762614162d38384262a3c5f0a1ad0897b2ea4f8ff8166c937b0",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "472f92967d0976aad5985a42588b03f9bf2c69a095e33cac92220064023c9ef7",
+    "name": "RatHat"
+  },
+  {
+    "hash": "5794a86e775ef082181a6f3d1fb10a115725ab8e9f9b2fe90d8e5867d52c000a",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "eba634769aba8119afdf4ad2ece439a8b2e55ff815b5f730a3d09612402c9164",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "3dd5458e632ac06687be1db8ed686262a0dbb700fb1ae2979f50e5392fbb82f5",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "2658993947f94c3dbf5703bd804e22544ddafc225853ca989cf934fe74d7fe7e",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "256bcb7149c4a88e858af435b3c190b1a86667bad51340bb5741a844473217b8",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "04c96f9c8b293a412b43cd397f5e279eb033ac0363a338ee2990b623c687143f",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "32b792707c2ccd7bc6ce62b2f44e001a3c6c090fc38296098b78a9b321a2ccab",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "876064188db505376250b6c500cd4c93cd70d93b6a3755003d6a23653326a619",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "42375753ec5cf4ed6e392b1b5937ae5a7a171fef0cd28cce97f9be51c8cf5014",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "88087fcc4e42de02b8d0788de37b705281e02395a3e7ed9f2a664ec53e576934",
+    "name": "Android.Malware.Generic"
+  },
+  {
     "hash": "26c1791e0394825865042d2ce39137fe3e53e713023605bddb9eb5c7499189ef",
     "name": "Android.Malware.Generic"
   },
@@ -748,58 +800,6 @@
     "name": "Ajina"
   },
   {
-    "hash": "6929dc1f530b29ea545109a2da0a4692766819c2c91db2961a06d2e12921d91a",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "a96be0f707bcca2893d255d8d02afe11948f53f94ee86c7eb961f12440738b69",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "8292c7ee91ac5233901895aa95e1bf3d2c28d71704194b6a66fdd0ef6a28fc59",
-    "name": "CoralCobra"
-  },
-  {
-    "hash": "d8db8ea7152d8ec7411dec03afa2a98228803afe92bbf85b9d9a9328f596b762",
-    "name": "ShadowSVM1"
-  },
-  {
-    "hash": "8fc0d755b0076b580067d11468195ae4666da23998a6f0e4e6f529dcea507e28",
-    "name": "ShadowSVM1"
-  },
-  {
-    "hash": "6a4df986576c8a776265c04a39c5a6b6b61f8ee894b378a0384523df8647c072",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "3ce2eefb872a9bda22f3c51ca35ce29a409db0cac4d3c9ac28e6a4a62e786098",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "bd0d4a4e8471182e04d3bc80a6f1af7a83077f7478e7afc2b87584fc47791b2a",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "b25b37049db4fa1f632c014a097f737456bc97b93e22a9fa56e549577e25325e",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "1620a9ce84313f20cc05b58e6396d0d4304778dc9fdd356cfe3ae392d9766044",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "b399c44a44157d21359f6f7cb4157a87e38f1325ffdf5f81fe76ba7ebfc2fab6",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "4e1e5af3170e1d47435d6f6352169e885e7401e9fb42f601fda5ffec36c05be5",
-    "name": "AetherC2"
-  },
-  {
-    "hash": "f1110340ebd515e0b2d8f2e6ca3412e254d7af25c72a9edceaa6ee01cd8fc279",
-    "name": "AetherC2"
-  },
-  {
     "hash": "68035149624491a75d1f52d573e986ae87133e6bc53debb490b28afd48528664",
     "name": "Android.Malware.Generic"
   },
@@ -984,6 +984,10 @@
     "name": "Android.Malware.Generic"
   },
   {
+    "hash": "6a4df986576c8a776265c04a39c5a6b6b61f8ee894b378a0384523df8647c072",
+    "name": "Android.Malware.Generic"
+  },
+  {
     "hash": "8e1629bc3fb69c7f6797f53cceb4111cfe738e67548576a8f4c9c0ba8fec6abf",
     "name": "Android.Malware.Generic"
   },
@@ -1005,6 +1009,10 @@
   },
   {
     "hash": "4a558379335dc5b65106d44cb683b00db25152d06741e3972fac668791f29eb4",
+    "name": "Android.Malware.Generic"
+  },
+  {
+    "hash": "3ce2eefb872a9bda22f3c51ca35ce29a409db0cac4d3c9ac28e6a4a62e786098",
     "name": "Android.Malware.Generic"
   },
   {
@@ -1673,14 +1681,6 @@
   },
   {
     "hash": "5a827571095e30f8b21d93899f85d5026c7b343924cf61eeacc5522b36034c24",
-    "name": "Android.Malware.Generic"
-  },
-  {
-    "hash": "3135300266e992364486e27aa3d9b08a6605622f22f6b8a8c12b23f746505b01",
-    "name": "Mirai"
-  },
-  {
-    "hash": "e985cac8fa7df9b51bc4548e7db71af65d664d17db26fb932b3b2d401e1def16",
     "name": "Android.Malware.Generic"
   }
 ]
